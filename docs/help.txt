@@ -1,0 +1,7 @@
+Hello World Karim Assi - Help
+
+Run helloworld from a terminal or command prompt. It prints:
+Hello, World from Karim_Assi!
+
+On Windows, open Command Prompt and run the installed helloworld.exe.
+On Linux, run helloworld after installing the DEB or RPM package.

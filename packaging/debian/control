@@ -1,0 +1,8 @@
+Package: helloworld-karim-assi
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Karim Assi <kha29@mail.aub.edu>
+Description: Hello World application by Karim Assi
+ A small console program that prints a personalized greeting.

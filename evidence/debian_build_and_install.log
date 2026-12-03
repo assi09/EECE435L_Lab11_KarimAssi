@@ -1,0 +1,42 @@
++ set -eu
++ dirname scripts/prove_deb_install.sh
++ cd scripts/..
++ sh scripts/build_deb.sh
+dpkg-deb: building package 'helloworld-karim-assi' in 'dist/helloworld_Karim_Assi_1.0_amd64.deb'.
+ new Debian package, version 2.0.
+ size 4708 bytes: control archive=400 bytes.
+     255 bytes,     8 lines      control              
+ Package: helloworld-karim-assi
+ Version: 1.0
+ Section: utils
+ Priority: optional
+ Architecture: amd64
+ Maintainer: Karim Assi <kha29@mail.aub.edu>
+ Description: Hello World application by Karim Assi
+  A small console program that prints a personalized greeting.
+drwxr-xr-x root/root         0 2026-12-03 10:26 ./
+drwxr-xr-x root/root         0 2026-12-03 10:26 ./usr/
+drwxr-xr-x root/root         0 2026-12-03 10:26 ./usr/local/
+drwxr-xr-x root/root         0 2026-12-03 10:28 ./usr/local/bin/
+-rwxr-xr-x root/root     15968 2026-12-03 10:28 ./usr/local/bin/helloworld
+drwxr-xr-x root/root         0 2026-12-03 10:26 ./usr/share/
+drwxr-xr-x root/root         0 2026-12-03 10:26 ./usr/share/doc/
+drwxr-xr-x root/root         0 2026-12-03 10:28 ./usr/share/doc/helloworld-karim-assi/
+-rw-r--r-- root/root      4041 2026-12-03 10:28 ./usr/share/doc/helloworld-karim-assi/README.md
+-rw-r--r-- root/root       259 2026-12-03 10:28 ./usr/share/doc/helloworld-karim-assi/help.txt
+-rw-r--r-- root/root       683 2026-12-03 10:28 ./usr/share/doc/helloworld-karim-assi/user_guide.txt
++ dpkg -i dist/helloworld_Karim_Assi_1.0_amd64.deb
+Selecting previously unselected package helloworld-karim-assi.
+(Reading database ... 17818 files and directories currently installed.)
+Preparing to unpack .../helloworld_Karim_Assi_1.0_amd64.deb ...
+Unpacking helloworld-karim-assi (1.0) ...
+Setting up helloworld-karim-assi (1.0) ...
++ dpkg -l helloworld-karim-assi
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Name                  Version      Architecture Description
++++-=====================-============-============-=====================================
+ii  helloworld-karim-assi 1.0          amd64        Hello World application by Karim Assi
++ helloworld
+Hello, World from Karim_Assi!

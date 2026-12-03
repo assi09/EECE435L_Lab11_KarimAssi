@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="a3a16820-6f5c-44c1-b7f2-1944a1df8cca" Name="Hello World Karim Assi" Language="1033"
+           Version="1.0.0" Manufacturer="Karim Assi"
+           UpgradeCode="f73517ac-a571-4d12-bb3b-38dd08d089ab">
+    <Package Id="*" InstallerVersion="500" Compressed="yes"
+             InstallScope="perMachine" />
+    <Media Id="1" Cabinet="helloworld.cab" EmbedCab="yes" />
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLFOLDER" Name="Hello World Karim Assi">
+          <Component Id="ApplicationComponent" Guid="2ce8772f-9482-4054-9152-1cbbe099f765">
+            <File Id="HelloWorldExe" Name="helloworld.exe" Source="dist/helloworld_Karim_Assi.exe" DiskId="1" KeyPath="yes" />
+          </Component>
+          <Directory Id="DOCSFOLDER" Name="docs">
+            <Component Id="DocumentationComponent" Guid="88f487b0-e6dc-4329-99d5-3abf5ce70db8">
+              <File Id="ReadmeFile" Source="README.md" DiskId="1" KeyPath="yes" />
+              <File Id="HelpFile" Source="docs/help.txt" DiskId="1" />
+              <File Id="UserGuideFile" Source="docs/user_guide.txt" DiskId="1" />
+            </Component>
+          </Directory>
+        </Directory>
+      </Directory>
+    </Directory>
+    <Feature Id="MainFeature" Title="Hello World Karim Assi" Level="1">
+      <ComponentRef Id="ApplicationComponent" />
+      <ComponentRef Id="DocumentationComponent" />
+    </Feature>
+  </Product>
+</Wix>

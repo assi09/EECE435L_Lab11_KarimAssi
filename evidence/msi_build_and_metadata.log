@@ -1,0 +1,25 @@
++ set -eu
++ dirname scripts/build_msi.sh
++ cd scripts/..
++ mkdir -p dist
++ x86_64-w64-mingw32-g++ -O2 -Wall -Wextra -static -static-libgcc -static-libstdc++ -o dist/helloworld_Karim_Assi.exe src/helloworld_windows.cpp
++ wixl --arch x64 -o dist/helloworld_Karim_Assi.msi packaging/windows/helloworld.wxs
++ msiinfo export dist/helloworld_Karim_Assi.msi Property
+Property	Value
+s72	l0
+Property	Property
+ALLUSERS	1
+Manufacturer	Karim Assi
+ProductLanguage	1033
+ProductCode	{A3A16820-6F5C-44C1-B7F2-1944A1DF8CCA}
+ProductName	Hello World Karim Assi
+ProductVersion	1.0.0
+UpgradeCode	{f73517ac-a571-4d12-bb3b-38dd08d089ab}
++ msiinfo export dist/helloworld_Karim_Assi.msi File
+File	Component_	FileName	FileSize	Version	Language	Attributes	Sequence
+s72	s72	l255	i4	S72	S20	I2	i4
+File	File
+HelloWorldExe	ApplicationComponent	helloworld.exe	2453830			512	1
+ReadmeFile	DocumentationComponent	README.md	4041			512	2
+HelpFile	DocumentationComponent	help.txt	259			512	3
+UserGuideFile	DocumentationComponent	user_guide.txt	683			512	4

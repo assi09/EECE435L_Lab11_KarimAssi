@@ -1,0 +1,19 @@
+Hello World Karim Assi - User Guide
+
+Windows
+1. Run helloworld_Karim_Assi.msi and follow the installer.
+2. Open Command Prompt and enter:
+   "C:\Program Files\Hello World Karim Assi\helloworld.exe"
+3. The program prints: Hello, World from Karim_Assi!
+4. Remove it through Settings > Apps > Installed apps.
+
+Debian or Ubuntu (x86-64)
+1. Install: sudo dpkg -i helloworld_Karim_Assi_1.0_amd64.deb
+2. Run: helloworld
+3. Check package: dpkg -l helloworld-karim-assi
+4. Remove: sudo dpkg -r helloworld-karim-assi
+
+Fedora or Red Hat (x86-64, optional)
+1. Install: sudo dnf install ./helloworld_Karim_Assi-1.0-1.x86_64.rpm
+2. Run: helloworld
+3. Remove: sudo dnf remove helloworld-karim-assi

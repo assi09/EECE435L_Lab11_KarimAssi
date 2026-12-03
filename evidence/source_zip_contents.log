@@ -1,0 +1,31 @@
+Archive:  dist/source.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  12-03-2026 12:00   src/
+      113  12-03-2026 12:00   src/helloworld_windows.cpp
+       96  12-03-2026 12:00   src/helloworld.c
+        0  12-03-2026 12:00   docs/
+      683  12-03-2026 12:00   docs/user_guide.txt
+      259  12-03-2026 12:00   docs/help.txt
+        0  12-03-2026 12:12   packaging/
+        0  12-03-2026 12:00   packaging/debian/
+      255  12-03-2026 12:00   packaging/debian/control
+        0  12-03-2026 12:03   packaging/windows/
+     1569  12-03-2026 12:25   packaging/windows/helloworld.wxs
+      538  12-03-2026 12:12   packaging/windows/build_with_wix.cmd
+        0  12-03-2026 12:02   packaging/rpm/
+      931  12-03-2026 12:02   packaging/rpm/helloworld-karim-assi.spec
+       96  12-03-2026 12:12   packaging/Dockerfile.rpm
+      576  12-03-2026 12:26   packaging/Dockerfile.build
+        0  12-03-2026 12:11   scripts/
+      660  12-03-2026 12:00   scripts/build_deb.sh
+      157  12-03-2026 12:11   scripts/prove_deb_install.sh
+      257  12-03-2026 12:21   scripts/build_source_zip.sh
+      709  12-03-2026 12:02   scripts/build_rpm.sh
+      407  12-03-2026 12:13   scripts/build_msi.sh
+     4041  12-03-2026 12:21   README.md
+     1906  12-03-2026 12:12   WINDOWS_PROOF_STEPS.md
+      987  12-03-2026 12:21   LINUX_PROOF_STEPS.md
+       44  12-03-2026 12:12   .gitignore
+---------                     -------
+    14284                     26 files
