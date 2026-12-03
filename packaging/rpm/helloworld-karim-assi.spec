@@ -1,3 +1,5 @@
+%global debug_package %{nil}
+
 Name:           helloworld-karim-assi
 Version:        1.0
 Release:        1%{?dist}
