@@ -1,6 +1,6 @@
 FROM fedora:43
 
-RUN dnf -y install gcc rpm-build tar gzip \
+RUN dnf -y --setopt=install_weak_deps=False install rpm-build tar gzip \
     && dnf clean all
 
 WORKDIR /work

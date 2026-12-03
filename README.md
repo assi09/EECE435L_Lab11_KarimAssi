@@ -37,7 +37,7 @@ The second command displays `dpkg-deb --build`, package metadata and contents, `
 
 The Linux source can also be built directly with `gcc -o helloworld src/helloworld.c` and run with `./helloworld`.
 
-On Fedora x86-64, install `gcc` and `rpm-build`, then run `sh scripts/build_rpm.sh` for the optional RPM. Run `sh scripts/build_source_zip.sh` to recreate `dist/source.zip`.
+For the optional RPM, first build the DEB to create the x86-64 Linux binary. On Fedora x86-64, install `rpm-build`, then run `sh scripts/build_rpm.sh`. The RPM uses that same binary. Run `sh scripts/build_source_zip.sh` to recreate `dist/source.zip`.
 
 For Windows, the `helloworld.wxs` source uses WiX v3 syntax. On a Windows machine with WiX v3 installed and its tools on `PATH`, run `packaging\windows\build_with_wix.cmd` from Command Prompt. The repository includes the compiled `dist/helloworld_Karim_Assi.exe` needed by that command. On Linux, `sh scripts/build_msi.sh` uses the MinGW cross-compiler and `wixl`, a WiX-compatible MSI compiler. Both paths produce `dist/helloworld_Karim_Assi.msi`. Install the MSI on Windows, then run `"C:\Program Files\Hello World Karim Assi\helloworld.exe"` in Command Prompt. The MSI includes the executable, this README, help, and user guide.
 

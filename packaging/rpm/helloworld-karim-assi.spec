@@ -4,16 +4,12 @@ Release:        1%{?dist}
 Summary:        Hello World application by Karim Assi
 License:        Unspecified
 Source0:        %{name}-%{version}.tar.gz
-BuildRequires:  gcc
 
 %description
 A small console program that prints a personalized greeting.
 
 %prep
 %setup -q
-
-%build
-gcc -O2 -Wall -Wextra -o helloworld src/helloworld.c
 
 %install
 mkdir -p %{buildroot}/usr/local/bin
