@@ -12,7 +12,7 @@ Archive:  dist/source.zip
       255  12-03-2026 12:00   packaging/debian/control
         0  12-03-2026 12:03   packaging/windows/
      1569  12-03-2026 12:25   packaging/windows/helloworld.wxs
-      538  12-03-2026 12:12   packaging/windows/build_with_wix.cmd
+      661  12-03-2026 12:30   packaging/windows/build_with_wix.cmd
         0  12-03-2026 12:02   packaging/rpm/
       931  12-03-2026 12:02   packaging/rpm/helloworld-karim-assi.spec
        96  12-03-2026 12:12   packaging/Dockerfile.rpm
@@ -28,4 +28,4 @@ Archive:  dist/source.zip
       987  12-03-2026 12:21   LINUX_PROOF_STEPS.md
        44  12-03-2026 12:12   .gitignore
 ---------                     -------
-    14284                     26 files
+    14407                     26 files
