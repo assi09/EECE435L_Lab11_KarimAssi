@@ -1,0 +1,13 @@
+WiX MSI property table
+Manufacturer	Karim Assi
+ProductName	Hello World Karim Assi
+ProductVersion	1.0.0
+
+MSI contents
+Hello World Karim Assi/helloworld.exe
+Hello World Karim Assi/docs/README.md
+Hello World Karim Assi/docs/help.txt
+Hello World Karim Assi/docs/user_guide.txt
+
+Executable match
+EXE_MATCHES

@@ -39,7 +39,7 @@ The Linux source can also be built directly with `gcc -o helloworld src/hellowor
 
 For the optional RPM, first build the DEB to create the x86-64 Linux binary. On Fedora x86-64, install `rpm-build`, then run `sh scripts/build_rpm.sh`. The RPM uses that same binary. Run `sh scripts/build_source_zip.sh` to recreate `dist/source.zip`.
 
-For Windows, the `helloworld.wxs` source uses WiX v3 syntax. On a Windows machine with WiX v3 installed and its tools on `PATH`, run `packaging\windows\build_with_wix.cmd` from Command Prompt. The repository includes the compiled `dist/helloworld_Karim_Assi.exe` needed by that command. On Linux, `sh scripts/build_msi.sh` uses the MinGW cross-compiler and `wixl`, a WiX-compatible MSI compiler. Both paths produce `dist/helloworld_Karim_Assi.msi`. Install the MSI on Windows, then run `"C:\Program Files\Hello World Karim Assi\helloworld.exe"` in Command Prompt. The MSI includes the executable, this README, help, and user guide.
+For Windows, the `helloworld.wxs` source uses WiX v3 syntax. On a Windows machine with WiX v3 installed and its tools on `PATH`, run `packaging\windows\build_with_wix.cmd` from Command Prompt. The repository includes the compiled `dist/helloworld_Karim_Assi.exe` needed by that command. The committed `dist/helloworld_Karim_Assi.msi` was built on Windows with WiX 3.14.1. On Linux, `sh scripts/build_msi.sh` offers an alternative build using the MinGW cross-compiler and `wixl`, a WiX-compatible MSI compiler. Install the MSI on Windows, then run `"C:\Program Files\Hello World Karim Assi\helloworld.exe"` in Command Prompt. The MSI includes the executable, this README, help, and user guide.
 
 ## Package structure and metadata
 
@@ -49,4 +49,4 @@ The DEB contains a `DEBIAN/control` metadata file and a filesystem payload. Its 
 
 ## Submission evidence
 
-The repository includes both package files, `source.zip`, metadata files, build commands, and Linux installation evidence. The MSI must be built with WiX, installed, and checked on an actual Windows desktop to provide the Windows screenshots required in the handout; those screenshots should be placed in `evidence/windows/` before the final submission. See `WINDOWS_PROOF_STEPS.md`.
+The repository includes the MSI, DEB, optional RPM, `source.zip`, metadata files, and build and installation logs. Windows screenshots in `evidence/windows/` show the WiX build, MSI file, installed entry, executable output, and installed metadata. The installer window was not captured, but the installed entry and successful run show the installation result. The Debian command log is in `evidence/debian_build_and_install.log`; real Debian screenshots should be added to `evidence/debian/` before final submission. See `WINDOWS_PROOF_STEPS.md` and `LINUX_PROOF_STEPS.md`.
