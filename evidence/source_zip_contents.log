@@ -24,8 +24,8 @@ Archive:  dist/source.zip
      1071  12-03-2026 12:36   scripts/build_rpm.sh
       407  12-03-2026 12:13   scripts/build_msi.sh
      4118  12-03-2026 12:36   README.md
-     1906  12-03-2026 12:12   WINDOWS_PROOF_STEPS.md
+     2095  12-03-2026 12:42   WINDOWS_PROOF_STEPS.md
       987  12-03-2026 12:21   LINUX_PROOF_STEPS.md
        44  12-03-2026 12:12   .gitignore
 ---------                     -------
-    14824                     26 files
+    15013                     26 files
